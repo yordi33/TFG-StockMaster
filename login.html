@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - StockMaster Pro</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #2c3e50; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .auth-box { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); width: 350px; text-align: center; }
+        h2 { color: #2c3e50; margin-bottom: 20px; }
+        input { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
+        .btn-login { width: 100%; padding: 12px; background: #27ae60; color: white; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+        .btn-login:hover { background: #219150; }
+        .link { display: block; margin-top: 15px; color: #7f8c8d; text-decoration: none; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="auth-box">
+        <h2>Iniciar Sesión</h2>
+        <form action="auth.php" method="POST">
+            <input type="email" name="email" placeholder="Correo electrónico" required>
+            <input type="password" name="password" placeholder="Contraseña" required>
+            <button type="submit" name="login" class="btn-login">Entrar al Sistema</button>
+        </form>
+        <a href="registro.html" class="link">¿No tienes cuenta? Regístrate gratis</a>
+    </div>
+</body>
+</html>
